@@ -160,12 +160,7 @@ The project followed a practical data analytics workflow:
 
 Data Cleaning → Data Preparation → Data Analysis → DAX → Data Visualization → Dashboard Design → Interactivity → Business Insights → Recommendations
 
-## Deliverables
 
-- Power BI Dashboard (`.pbix`)
-- Dashboard Screenshots
-- Executive Insights Report
-- Project README
 
 ## Author
 
